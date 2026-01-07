@@ -1,0 +1,92 @@
+#Project 1 — EDA & Storytelling
+
+## **Executive Insights Summary**
+
+---
+
+##Business Overview
+
+This analysis reviewed last year’s e-commerce sales performance to help leadership quickly understand revenue trends, customer behavior, and growth opportunities.
+Key performance indicators such as revenue, order value, and customer contribution were analyzed and visualized in a single dashboard to support data-driven decision-making.
+
+---
+
+##Key Performance Highlights
+
+* Revenue shows clear monthly variation, indicating **seasonal demand patterns**
+* A small number of products and regions contribute a **disproportionate share of sales**
+* Customer purchasing behavior suggests opportunities to **increase repeat purchases and order value**
+
+---
+
+##Three Actionable Insights
+
+1. Revenue Is Seasonal — Timing Matters
+
+**Insight:**
+Sales peak during specific months, while other periods consistently underperform.
+
+**What this means for Sales:**
+Revenue is not evenly distributed across the year. High-performing months drive a significant portion of annual sales.
+
+**Action:**
+
+* Increase marketing spend and inventory levels ahead of peak months
+* Use promotions and bundles to stimulate demand during slower periods
+
+---
+
+2. A Small Set of Products and Regions Drive Most Revenue
+
+**Insight:**
+Top-performing products and regions account for a large share of total sales, while many others contribute marginally.
+
+**What this means for Sales:**
+Not all products and regions deserve equal focus.
+
+**Action:**
+
+* Prioritize sales efforts, promotions, and stock availability for top products
+* Re-evaluate underperforming products and regions for repositioning or cost reduction
+
+---
+
+3.  Customers with Higher Order Value Are Key to Growth
+
+**Insight:**
+Customers with higher average order values contribute significantly more revenue than one-time or low-value buyers.
+
+**What this means for Sales:**
+Growth is not just about acquiring new customers, but **increasing value per customer**.
+
+**Action:**
+
+* Introduce cross-selling and upselling strategies
+* Offer incentives for repeat purchases and higher basket sizes
+
+---
+
+##Strategic Recommendations
+
+* Focus sales planning around **seasonal demand trends**
+* Allocate resources toward **high-performing products and regions**
+* Implement strategies to **increase Average Order Value and repeat purchases**
+
+---
+
+##Business Impact
+
+This dashboard enables leadership to:
+
+* Monitor performance at a glance
+* Identify revenue drivers and risks quickly
+* Make informed decisions on pricing, promotions, and sales strategy
+
+---
+
+##Skills Demonstrated
+
+* Exploratory Data Analysis (EDA)
+* KPI development and business interpretation
+* Data cleaning and transformation
+* Executive-level storytelling with dashboards
